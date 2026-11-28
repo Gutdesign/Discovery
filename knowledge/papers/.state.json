@@ -12,6 +12,10 @@
     "reading": "01a18bcb-07bc-7d73-82b1-3e773577a958",
     "mm-rag": "01a18bcb-0021-7dfe-80cf-bf9cfd34a16f",
     "graph-search": "01a18bcb-027e-778a-9ba8-a594a3eed6fb",
-    "rag": "01a18bca-ff0a-7951-877d-70b3ec87e6fa"
-  }
+    "rag": "01a18bca-ff0a-7951-877d-70b3ec87e6fa",
+    "llm-extraction": "01a22164-52b8-7285-b2ab-64288849b54f",
+    "llm-stability": "01a22164-53a5-7553-b77c-69746887107d"
+  },
+  "llm-extraction": "2026-11-28",
+  "llm-stability": "2026-11-28"
 }

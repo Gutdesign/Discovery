@@ -56,6 +56,26 @@
       "backfill_from": "2024-01-01",
       "folder": "all",
       "alphaxiv": {"question": "extracting and converting data from building formats and CAD/BIM systems: IFC, DXF, DWG, RVT", "keywords": ["IFC", "DXF", "DWG", "RVT"]}
+    },
+    {
+      "slug": "llm-extraction",
+      "name": "LLM extraction of requirements & facts from documents",
+      "terms": ["requirements extraction", "requirement extraction", "extracting requirements", "fact extraction", "atomic facts", "atomic claims", "claim extraction", "claim decomposition", "structured extraction", "structured information extraction", "document-level information extraction", "key information extraction", "schema-guided extraction", "constraint extraction", "rule extraction", "obligation extraction", "specification extraction", "compliance checking", "regulatory compliance", "requirements engineering", "technical documents", "technical specifications", "tender documents", "engineering documents"],
+      "require": ["LLM", "LLMs", "large language model", "large language models", "language model", "GPT-4", "GPT-4o"],
+      "cats": ["cs.CL", "cs.AI", "cs.IR", "cs.SE", "cs.LG", "cs.DL", "cs.CE"],
+      "backfill_from": "2025-01-01",
+      "folder": "alphaxiv",
+      "alphaxiv": {"question": "using LLMs to extract requirements, constraints and atomic facts from long technical, regulatory and engineering documents (specifications, tender documents, construction design documentation) with evidence quotes, high recall and verification", "keywords": ["requirements extraction", "atomic facts", "information extraction", "compliance checking"]}
+    },
+    {
+      "slug": "llm-stability",
+      "name": "Stability & reproducibility of LLM extraction",
+      "terms": ["nondeterminism", "non-determinism", "nondeterministic", "reproducibility", "run-to-run", "output consistency", "output variability", "output stability", "self-consistency", "prompt sensitivity", "temperature 0", "majority voting", "inconsistency of LLM", "LLM consistency", "LLM variability"],
+      "require": ["information extraction", "data extraction", "entity extraction", "structured output", "structured outputs", "LLM-as-a-judge", "LLM judge", "fact verification", "document extraction", "document understanding"],
+      "cats": ["cs.CL", "cs.AI", "cs.IR", "cs.SE", "cs.LG", "cs.DL", "cs.CE"],
+      "backfill_from": "2025-01-01",
+      "folder": "alphaxiv",
+      "alphaxiv": {"question": "making LLM information extraction and document checking stable and reproducible: run-to-run variance, nondeterminism at temperature 0, self-consistency and voting, confidence and abstention, verification of extracted facts", "keywords": ["reproducibility", "nondeterminism", "self-consistency", "information extraction"]}
     }
   ]
 }
