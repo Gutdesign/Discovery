@@ -9,6 +9,7 @@
 | Реестр компаний (читаемый вид, генерируется) | `companies/registry.md` |
 | Рыночные данные (темпы роста и др.) | `markets/` |
 | Болевые точки с оценкой доказательств | `pains.md` |
+| Подходы и практики (извлечение, сравнение документов) | `practices/` |
 
 Реестр: разделитель `;`, кодировка UTF-8 с BOM (чтобы Excel с русской локалью открывал без перекодирования).
 Команды: `python scripts/registry.py build` — пересобрать `registry.md`; `python scripts/registry.py merge updates.csv` — влить обновления по `id`; `python scripts/registry.py stats` — покрытие этапов и заполненность полей.
